@@ -22,6 +22,16 @@ public class Bullet : MonoBehaviour
             Health hp = other.GetComponent<Health>();
             if (hp != null) hp.TakeDamage(damage);
         }
+
+        if (other.CompareTag(targetTag))
+        {
+            Health hp = other.GetComponent<Health>();
+            if (hp != null) hp.TakeDamage(damage);
+        }
+
         Destroy(gameObject);
     }
+
+
+
 }

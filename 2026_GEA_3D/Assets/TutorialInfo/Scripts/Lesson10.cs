@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class Lesson10 : MonoBehaviour
@@ -356,18 +357,4 @@ public class Lesson10 : MonoBehaviour
         }
     }
 
-
-    [ContextMenu("예측 6")]
-    void Predict6()
-    {
-        int i = 5;
-        int a = i++;
-        int b = ++i;
-        Debug.Log(a + " " + b + " " + i);
-        bool isDead = false;
-        if (isDead = true) Debug.Log("사망");
-        Debug.Log(true || false && false);
-        int x = 15;
-        // if (1 < x < 10) Debug.Log("범위 안");
-    }
 }
